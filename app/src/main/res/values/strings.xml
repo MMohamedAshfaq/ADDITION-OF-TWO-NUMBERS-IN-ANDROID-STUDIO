@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Addition Of Two Numbers</string>
+    <string name="badge_title">ADDITION OF TWO NUMBERS</string>
+    <string name="title_sum_calculator">Sum Calculator</string>
+    <string name="subtitle_sum_calculator">Enter two values below to compute their total.</string>
+    <string name="hint_first_number">First Number</string>
+    <string name="plus_sign">+</string>
+    <string name="hint_second_number">Second Number</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_calculate_sum">Calculate Sum</string>
+    <string name="hint_result">Summation Result</string>
+    <string name="initial_result">0</string>
+</resources>
